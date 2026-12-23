@@ -6,7 +6,7 @@
   const PHONE_PATTERN = /(?<!\d)(?:\+?1[\s.\-]*)?\(?\d{3}\)?[\s.\-]*\d{3}[\s.\-]*\d{4}(?!\d)/g;
 
   // Anything longer is a block of text that happens to contain a number, not a number being copied.
-  const MAX_SELECTION_LENGTH = 100;
+  const MAX_SELECTION_LENGTH = 30;
 
   /**
    * Pulls the phone number out of a selection, ignoring text around it such as
