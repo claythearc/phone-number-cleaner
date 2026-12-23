@@ -1,0 +1,23 @@
+{
+    "manifest_version": 3,
+    "name": "Phone Number Cleaner",
+    "version": "1.0",
+    "description": "Automatically removes non-numeric characters from phone numbers when copying",
+    "permissions": [
+      "activeTab"
+    ],
+    "content_scripts": [
+      {
+        "matches": [
+            "https://*.leadperfection.com/*",
+            "http://*.leadperfection.com/*"
+    ],
+        "js": ["content.js"],
+        "run_at": "document_end"
+      }
+    ],
+    "action": {
+      "default_popup": "popup.html",
+      "default_title": "Phone Number Cleaner"
+    }
+  }
