@@ -4,6 +4,10 @@ A small Chrome extension for LeadPerfection. When you copy a phone number, it st
 
 `(931) - 555 - 5555` becomes `9315555555`
 
+It also ignores anything picked up around the number, such as the label after it or image text before it:
+
+`(555) 555 - 5555 (Home)` becomes `5555555555`
+
 It only runs on LeadPerfection pages and does not send anything anywhere.
 
 ## Install (about 2 minutes)
@@ -22,6 +26,7 @@ Highlight a phone number in LeadPerfection and copy it as usual (Ctrl+C). A gree
 
 ## Good to know
 
+- If your selection contains more than one phone number, or is a long block of text, it is copied unchanged.
 - Chrome may occasionally show a warning about "developer mode extensions". That's expected for extensions installed this way; just close it.
 - To update, download the new zip, extract it over the old folder, then click the round reload arrow on the extension's card at `chrome://extensions`.
 - To remove it, click **Remove** on that same card.
@@ -32,6 +37,6 @@ Highlight a phone number in LeadPerfection and copy it as usual (Ctrl+C). A gree
 Pushing a version tag builds the zip and publishes a release automatically:
 
 ```
-git tag v1.0
-git push origin v1.0
+git tag v1.1
+git push origin v1.1
 ```
