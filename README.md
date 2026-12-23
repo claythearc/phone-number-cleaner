@@ -40,3 +40,5 @@ Pushing a version tag builds the zip and publishes a release automatically:
 git tag v1.1
 git push origin v1.1
 ```
+
+Creating the release from the GitHub **Releases** page with a new tag works too; the zip is attached to it a minute or so later.
